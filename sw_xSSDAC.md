@@ -1,4 +1,4 @@
-# About this project
+# About this repository
 This repository is software part of my DIY digital audio project that features XMOS xCORE embeded processor.
 The main objective of this project is to integrate all the major process required to configure digital audio device such as USB DAC or SD audio player. Integrated processes are;
 
