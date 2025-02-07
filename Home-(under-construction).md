@@ -1,6 +1,6 @@
 # About this repository
-This repository is software part of my DIY digital audio project that features XMOS xCORE embeded processor.
-The main objective of this project is to integrate all the major process required to configure digital audio device such as USB DAC or SD audio player. Integrated processes are;
+This repository is the software part of my DIY digital audio project that features XMOS xCORE embedded processor.
+The main objective of this project is to integrate all the major processes required to configure a digital audio device such as a USB DAC or SD audio player. Integrated processes are;
 
 * USB audio class
 * Audio sample interpolation
@@ -11,10 +11,10 @@ The main objective of this project is to integrate all the major process require
 * AVI player
 * Flac decoder
 
-As I mentioned in the second item above, one interesting challenge is to implement an audio sample interpolation process by software. In year 2018, an innovative interpolation technique for audio DAC applications, so-called SSDAC (Super Sampling DAC), was introduced in "トランジスタ技術" magazine, a popular monthly magazine for electronics engineers and hobbyists in Japan. SSDAC doesn't use conventioal FIR filter-based interpolation technique but uses cubic spline function to interpolate audio samples. Though the original SSDAC was implemented using FPGA based hardware logic, I thought it was one of the most suitable application for XMOS architecture. So I start this project. For detailed information on the original SSDAC, refer [article](https://www.cqpub.co.jp/toragi/2008-2020/tabid/879/Default.html) published in "トランジスタ技術" magazine, issue of October 2018.
+As I mentioned in the second item above, one interesting challenge is to implement an audio sample interpolation process by software. In the year 2018, an innovative interpolation technique for audio DAC applications, so-called SSDAC (Super Sampling DAC), was introduced in "トランジスタ技術" magazine, a popular monthly magazine for electronics engineers and hobbyists in Japan. SSDAC doesn't use conventional FIR filter-based interpolation technique but uses cubic spline function to interpolate audio samples. Though the original SSDAC was implemented using FPGA-based hardware logic, I thought it was one of the most suitable applications for XMOS architecture. So I start this project. For detailed information on the original SSDAC, refer [article](https://www.cqpub.co.jp/toragi/2008-2020/tabid/879/Default.html) published in "トランジスタ技術" magazine, issue of October 2018.
  
 # Included xTIMEcomposer projects
-XTC project                   | Desctiption
+XTC project                   | Description
 ---                           | ---
 app_usb_sdc_ssdac_xSSDAC-SD-V2| An application for the [hardware](https://github.com/sa9ra1xken/hw_xSSDAC)    
 module_adat_rx                | Clone from https://github.com/xcore/sc_adat
